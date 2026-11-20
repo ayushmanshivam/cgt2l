@@ -1,0 +1,6 @@
+﻿{
+  "server_url": "https://<tenant>.online.tableau.com/",
+  "pat_name": "",
+  "pat_secret": "",
+  "site_id": "<site-id>"
+}
